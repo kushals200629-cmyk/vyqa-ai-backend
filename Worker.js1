@@ -1,3 +1,4 @@
+// VYQA GitHub deployment trigger
 export default {
   async fetch(request, env) {
     const corsHeaders = {
