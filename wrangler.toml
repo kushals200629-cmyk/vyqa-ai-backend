@@ -1,5 +1,5 @@
 name = "vyqa-ai"
-main = "worker.js"
+main = "Worker.js1"
 compatibility_date = "2026-12-03"
 
 [ai]
